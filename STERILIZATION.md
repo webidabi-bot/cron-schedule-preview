@@ -1,6 +1,6 @@
 # v0.1 clean snapshot audit
 
-Prepared 2026-11-29. Local release candidate; not published.
+Prepared 2026-11-29. Clean source snapshot prepared for the v0.1 release.
 
 ## Scope and findings
 
@@ -25,4 +25,4 @@ Browser verification on the review checkout covered UTC output, invalid extra-fi
 
 ## Publication boundary
 
-Nothing has been published from this snapshot. No distribution license has been selected; add the chosen license before publication. This audit applies to the reviewed files; later changes require review.
+The release uses the MIT license. This audit applies to the reviewed files; later changes require review.

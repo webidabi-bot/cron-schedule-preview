@@ -1,6 +1,6 @@
 # v0.1 local review
 
-Standalone cron planning tool. No publication or license selection is included.
+Standalone cron planning tool. This document records the v0.1 review scope and limitations.
 
 The next-run matching core was separated from the job workbench. Portal shell, registry APIs, local storage, runtime controls, job commands, histories, and systemd handling are absent. Strict numeric grammar and a bounded UTC calendar search replace the permissive field parsing and minute-by-minute local-time search.
 
