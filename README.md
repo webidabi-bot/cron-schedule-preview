@@ -8,6 +8,12 @@ A browser-only planning tool for numeric five-field cron expressions. Validate a
 
 Check a schedule before putting it into a scheduler. Enter an expression, choose a starting instant, and inspect the matching calendar times without installing or running a job.
 
+## Live demo
+
+**[Try Cron Schedule Preview in your browser](https://webidabi-bot.github.io/cron-schedule-preview/)**
+
+Enter a five-field expression, choose a UTC start time, and preview the matching dates. Everything is calculated in your browser; no jobs are installed or run. No installation or account required.
+
 ## Features
 
 - **Strict validation:** exactly five numeric cron fields, with explicit supported syntax.
@@ -139,3 +145,7 @@ Report reproducible bugs through [GitHub issues](https://github.com/webidabi-bot
 ## License
 
 [MIT](LICENSE). Copyright 2026 Cron Schedule Preview contributors.
+
+## Hosting
+
+GitHub Pages deploys from `main` after tests pass. Only the application HTML, CSS, and JavaScript are published as the site. Relative paths support the repository subpath. The hosted version provides the same validation and UTC calculations as the local app.
