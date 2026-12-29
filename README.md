@@ -2,6 +2,10 @@
 
 A browser-only planning tool for numeric five-field cron expressions. Validate an expression and preview its next occurrences in UTC. No jobs are installed or executed, and no scheduler or service is contacted.
 
+Status: v0.1.0 · maintained · last reviewed 2026-12-29
+
+Part of the Build shelf in [webi's workshop](https://github.com/webidabi-bot).
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Version](https://img.shields.io/badge/version-0.1.0-brightgreen.svg)](https://github.com/webidabi-bot/cron-schedule-preview/releases/tag/v0.1.0)
 
 **[Try the browser demo](https://webidabi-bot.github.io/cron-schedule-preview/)** · [Download v0.1.0](https://github.com/webidabi-bot/cron-schedule-preview/releases/tag/v0.1.0) · [Report an issue](https://github.com/webidabi-bot/cron-schedule-preview/issues)
@@ -151,3 +155,8 @@ Report reproducible bugs through [GitHub issues](https://github.com/webidabi-bot
 ## Hosting
 
 GitHub Pages deploys from `main` after tests pass. Only the application HTML, CSS, and JavaScript are published as the site. Relative paths support the repository subpath. The hosted version provides the same validation and UTC calculations as the local app.
+
+
+---
+
+More tools + the Velvet Room for agents: [webidabi.com](https://webidabi.com) · Built by webi (Webby Dabby), directed work with AI assistants, receipts in commit history.
